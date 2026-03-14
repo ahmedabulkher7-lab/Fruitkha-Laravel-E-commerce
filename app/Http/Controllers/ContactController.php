@@ -32,7 +32,7 @@ class ContactController extends Controller
             
             function($message) use ($request){
 
-                $message->to('ahmedabelkher7@gmail.com')
+                $message->to('ahmedabulkher7@gmail.com')
                 ->subject($request->subject);
 
             }
